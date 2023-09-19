@@ -1,0 +1,5 @@
+Welcome to the spicetify-oneko-sleep-in-place wiki!
+
+Just wanted to give a heads-up, my dev environment is v jank. My code changes were made by adding a new extension manually using the [Spicetify Creator](https://github.com/FlafyDev/spicetify-creator). I probably should have used a dev build of spicetify but I was a bit impatient. My Oneko did not work correctly on my local build until I also had the Oneko from the marketplace running too. That being said, my changes will have to be tested on an actual dev environment to make sure they work. Also huge thank you to [kyrie25](https://github.com/kyrie25/spicetify-oneko/commits?author=kyrie25) for porting this plugin over to spicetify!! The little cat makes me very happy and I was so excited to see crimew.gay was there lmao. Thanks for reading! :]
+
+Final note: my checkbox I added is very default and ugly. If anyone wants to flex some css magic on that feel free!
